@@ -59,7 +59,7 @@ We welcome feature suggestions! Please open an issue with:
 
 ### Prerequisites
 
-- Go 1.19 or later
+- Go 1.21 or later (tested with Go 1.24)
 - Git
 
 ### Getting Started
